@@ -2,7 +2,7 @@
 """
 Little bit adjusted script from The art of the randomness book
 
-generate random offset number and than encode. Use generated key to decode the text
+generate random offset number and than encode text in file. Use generated key to decode the text
 """
 import re
 import sys
